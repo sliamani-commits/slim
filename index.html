@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="YouTube Clone - Watch and discover amazing videos">
+    <title>YouTube Clone - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-left">
+            <button class="icon-btn menu-btn" id="menu-toggle">
+                <svg viewBox="0 0 24 24">
+                    <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+                </svg>
+            </button>
+            <div class="logo">
+                <svg viewBox="0 0 90 20" class="logo-svg">
+                    <path d="M27.9727 3.12324C27.6435 1.89323 26.6768 0.926623 25.4468 0.597366C23.2197 2.24288e-07 14.285 0 14.285 0C14.285 0 5.35042 2.24288e-07 3.12323 0.597366C1.89323 0.926623 0.926623 1.89323 0.597366 3.12324C2.24288e-07 5.35042 0 10 0 10C0 10 2.24288e-07 14.6496 0.597366 16.8768C0.926623 18.1068 1.89323 19.0734 3.12323 19.4026C5.35042 20 14.285 20 14.285 20C14.285 20 23.2197 20 25.4468 19.4026C26.6768 19.0734 27.6435 18.1068 27.9727 16.8768C28.5701 14.6496 28.5701 10 28.5701 10C28.5701 10 28.5677 5.35042 27.9727 3.12324Z" fill="#FF0000"/>
+                    <path d="M11.4253 14.2854L18.8477 10.0004L11.4253 5.71533V14.2854Z" fill="white"/>
+                </svg>
+                <span class="logo-text">YouTube</span>
+            </div>
+        </div>
+        
+        <div class="header-center">
+            <form class="search-form">
+                <input type="text" placeholder="Search" class="search-input" id="search-input">
+                <button type="submit" class="search-btn">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                    </svg>
+                </button>
+            </form>
+            <button class="icon-btn voice-btn">
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3z"/>
+                    <path d="M17 11c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V21h2v-3.08c3.39-.49 6-3.39 6-6.92h-2z"/>
+                </svg>
+            </button>
+        </div>
+        
+        <div class="header-right">
+            <button class="icon-btn">
+                <svg viewBox="0 0 24 24">
+                    <path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/>
+                </svg>
+            </button>
+            <button class="icon-btn">
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2zm-2 1H8v-6c0-2.48 1.51-4.5 4-4.5s4 2.02 4 4.5v6z"/>
+                </svg>
+            </button>
+            <div class="user-avatar">
+                <div class="avatar-circle">YT</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+                    </svg>
+                    <span>Home</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M14.97 16.95L10 13.87V7h2v5.76l4.03 2.49-1.06 1.7zM12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9zm0 16c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/>
+                    </svg>
+                    <span>Shorts</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-1 9h-4v4h-2v-4H9V9h4V5h2v4h4v2z"/>
+                    </svg>
+                    <span>Subscriptions</span>
+                </a>
+            </nav>
+            
+            <div class="sidebar-divider"></div>
+            
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M11 7l-1.41 1.41L14.17 13H4v2h10.17l-4.59 4.59L11 21l7-7-7-7z"/>
+                    </svg>
+                    <span>Library</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                    </svg>
+                    <span>History</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M18 9l-1.41-1.42L10 14.17l-2.59-2.58L6 13l4 4zm1-6h-4.18C14.4 1.84 13.3 1 12 1c-1.3 0-2.4.84-2.82 2H5c-.14 0-.27.01-.4.04-.39.08-.74.28-1.01.55-.18.18-.33.4-.43.64-.1.23-.16.49-.16.77v14c0 .27.06.54.16.78s.25.45.43.64c.27.27.62.47 1.01.55.13.02.26.03.4.03h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7-.25c.41 0 .75.34.75.75s-.34.75-.75.75-.75-.34-.75-.75.34-.75.75-.75zM19 19H5V5h14v14z"/>
+                    </svg>
+                    <span>Your videos</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12 2l-5.5 9h11L12 2zm0 3.84L13.93 9h-3.87L12 5.84zM17.5 13c-2.49 0-4.5 2.01-4.5 4.5s2.01 4.5 4.5 4.5 4.5-2.01 4.5-4.5-2.01-4.5-4.5-4.5zm0 7c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5zM3 21.5h8v-8H3v8zm2-6h4v4H5v-4z"/>
+                    </svg>
+                    <span>Watch Later</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                    </svg>
+                    <span>Liked videos</span>
+                </a>
+            </nav>
+            
+            <div class="sidebar-divider"></div>
+            
+            <div class="sidebar-section">
+                <h3 class="sidebar-title">Subscriptions</h3>
+                <a href="#" class="nav-item">
+                    <div class="channel-avatar" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">TN</div>
+                    <span>Tech News</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <div class="channel-avatar" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">MC</div>
+                    <span>Music Channel</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <div class="channel-avatar" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">GC</div>
+                    <span>Gaming Central</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <div class="channel-avatar" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">EC</div>
+                    <span>Education</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <div class="channel-avatar" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">VL</div>
+                    <span>Vlog Life</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="content" id="content">
+            <!-- Filter Chips -->
+            <div class="chips-wrapper">
+                <button class="chip active">All</button>
+                <button class="chip">Gaming</button>
+                <button class="chip">Music</button>
+                <button class="chip">Live</button>
+                <button class="chip">News</button>
+                <button class="chip">Sports</button>
+                <button class="chip">Learning</button>
+                <button class="chip">Fashion</button>
+                <button class="chip">Comedy</button>
+                <button class="chip">Technology</button>
+                <button class="chip">Cooking</button>
+            </div>
+
+            <!-- Video Grid -->
+            <div class="video-grid">
+                <!-- Video Card 1 -->
+                <div class="video-card">
+                    <div class="thumbnail">
+                        <img src="https://via.placeholder.com/360x202/667eea/ffffff?text=Amazing+Tech+Tutorial" alt="Video thumbnail">
+                        <span class="duration">12:34</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">TN</div>
+                        <div class="video-details">
+                            <h3 class="video-title">Amazing Technology Tutorial for Beginners 2024</h3>
+                            <p class="channel-name">Tech News</p>
+                            <p class="video-stats">1.2M views • 2 days ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 2 -->
+                <div class="video-card">
+                    <div class="thumbnail">
+                        <img src="https://via.placeholder.com/360x202/f093fb/ffffff?text=Epic+Music+Mix" alt="Video thumbnail">
+                        <span class="duration">45:02</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">MC</div>
+                        <div class="video-details">
+                            <h3 class="video-title">Epic Music Mix 2024 - Best Songs Playlist</h3>
+                            <p class="channel-name">Music Channel</p>
+                            <p class="video-stats">856K views • 1 week ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 3 -->
+                <div class="video-card">
+                    <div class="thumbnail">
+                        <img src="https://via.placeholder.com/360x202/4facfe/ffffff?text=Gaming+Highlights" alt="Video thumbnail">
+                        <span class="duration">18:45</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">GC</div>
+                        <div class="video-details">
+                            <h3 class="video-title">Top Gaming Moments That Will Blow Your Mind!</h3>
+                            <p class="channel-name">Gaming Central</p>
+                            <p class="video-stats">2.3M views • 3 days ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 4 -->
+                <div class="video-card">
+                    <div class="thumbnail">
+                        <img src="https://via.placeholder.com/360x202/43e97b/ffffff?text=Learn+Coding" alt="Video thumbnail">
+                        <span class="duration">25:18</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">EC</div>
+                        <div class="video-details">
+                            <h3 class="video-title">Learn to Code in 30 Days - Complete BeginnerGuide</h3>
+                            <p class="channel-name">Education</p>
+                            <p class="video-stats">654K views • 5 days ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 5 -->
+                <div class="video-card">
+                    <div class="thumbnail">
+                        <img src="https://via.placeholder.com/360x202/fa709a/ffffff?text=Daily+Vlog" alt="Video thumbnail">
+                        <span class="duration">15:23</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">VL</div>
+                        <div class="video-details">
+                            <h3 class="video-title">My Life as a Content Creator - Daily Vlog #45</h3>
+                            <p class="channel-name">Vlog Life</p>
+                            <p class="video-stats">423K views • 1 day ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 6 -->
+                <div class="video-card">
+                    <div class="thumbnail">
+                        <img src="https://via.placeholder.com/360x202/a8edea/000000?text=Travel+Adventure" alt="Video thumbnail">
+                        <span class="duration">22:10</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">TA</div>
+                        <div class="video-details">
+                            <h3 class="video-title">Exploring Hidden Gems Around the World</h3>
+                            <p class="channel-name">Travel Adventures</p>
+                            <p class="video-stats">987K views • 4 days ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 7 -->
+                <div class="video-card">
+                    <div class="thumbnail">
+                        <img src="https://via.placeholder.com/360x202/ff9a9e/ffffff?text=Cooking+Show" alt="Video thumbnail">
+                        <span class="duration">16:55</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar" style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);">CS</div>
+                        <div class="video-details">
+                            <h3 class="video-title">5-Minute Recipes That Anyone Can Make</h3>
+                            <p class="channel-name">Cooking Studio</p>
+                            <p class="video-stats">1.5M views • 6 days ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 8 -->
+                <div class="video-card">
+                    <div class="thumbnail">
+                        <img src="https://via.placeholder.com/360x202/ffecd2/000000?text=Fitness+Tips" alt="Video thumbnail">
+                        <span class="duration">11:30</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">FT</div>
+                        <div class="video-details">
+                            <h3 class="video-title">Transform Your Body in 30 Days - Full Workout</h3>
+                            <p class="channel-name">Fitness Today</p>
+                            <p class="video-stats">732K views • 2 days ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 9 -->
+                <div class="video-card">
+                    <div class="thumbnail">
+                        <img src="https://via.placeholder.com/360x202/ff6b6b/ffffff?text=News+Update" alt="Video thumbnail">
+                        <span class="duration">8:42</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar" style="background: linear-gradient(135deg, #ff6b6b 0%, #ffa500 100%);">NN</div>
+                        <div class="video-details">
+                            <h3 class="video-title">Breaking News: Major Technology Breakthrough</h3>
+                            <p class="channel-name">News Network</p>
+                            <p class="video-stats">2.1M views • 12 hours ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 10 -->
+                <div class="video-card">
+                    <div class="thumbnail">
+                        <img src="https://via.placeholder.com/360x202/c44569/ffffff?text=Movie+Review" alt="Video thumbnail">
+                        <span class="duration">20:15</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar" style="background: linear-gradient(135deg, #c44569 0%, #540032 100%);">MR</div>
+                        <div class="video-details">
+                            <h3 class="video-title">Best Movies of 2024 - What You Need to Watch</h3>
+                            <p class="channel-name">Movie Reviews</p>
+                            <p class="video-stats">1.8M views • 1 week ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 11 -->
+                <div class="video-card">
+                    <div class="thumbnail">
+                        <img src="https://via.placeholder.com/360x202/38ef7d/000000?text=Science+Facts" alt="Video thumbnail">
+                        <span class="duration">14:27</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar" style="background: linear-gradient(135deg, #38ef7d 0%, #11998e 100%);">SF</div>
+                        <div class="video-details">
+                            <h3 class="video-title">Mind-Blowing Science Facts You Never Knew</h3>
+                            <p class="channel-name">Science Fun</p>
+                            <p class="video-stats">945K views • 3 days ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 12 -->
+                <div class="video-card">
+                    <div class="thumbnail">
+                        <img src="https://via.placeholder.com/360x202/ee9ca7/ffffff?text=Art+Tutorial" alt="Video thumbnail">
+                        <span class="duration">32:50</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar" style="background: linear-gradient(135deg, #ee9ca7 0%, #ffdde1 100%);">AT</div>
+                        <div class="video-details">
+                            <h3 class="video-title">Digital Art for Beginners - Step by Step Guide</h3>
+                            <p class="channel-name">Art Tutorials</p>
+                            <p class="video-stats">567K views • 4 days ago</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // Toggle sidebar
+        const menuToggle = document.getElementById('menu-toggle');
+        const sidebar = document.getElementById('sidebar');
+        const content = document.getElementById('content');
+        
+        menuToggle.addEventListener('click', () => {
+            sidebar.classList.toggle('collapsed');
+            content.classList.toggle('expanded');
+        });
+    </script>
+</body>
+</html>
